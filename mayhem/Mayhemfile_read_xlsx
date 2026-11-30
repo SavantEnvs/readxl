@@ -1,0 +1,9 @@
+project: savantenvs/readxl
+target: read_xlsx
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/read_xlsx/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_read_xlsx
+    libfuzzer: true
+    timeout: 10

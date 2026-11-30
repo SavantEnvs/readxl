@@ -1,0 +1,9 @@
+project: savantenvs/readxl
+target: read_xlsx_encrypted
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/read_xlsx_encrypted/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_read_xlsx_encrypted
+    libfuzzer: true
+    timeout: 10
